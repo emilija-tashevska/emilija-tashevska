@@ -25,6 +25,5 @@ Aggregates open-source geopolitical signals to detect emerging strategic develop
 - Geopolitical intelligence systems  
 - Data infrastructure for complex information environments
 
-**## Philosophy
-**
+** Philosophy**
 I’m interested in building systems that expand human knowledge.
