@@ -4,9 +4,7 @@ I build AI systems that detect signals in complex information environments.
 
 My work focuses on combining real-world data streams with AI reasoning to identify meaningful events in markets, geopolitics, and open information systems.
 
-Background: Economics & Finance → Product Strategy → Technical Systems
-
----
+**Background:** Economics & Finance → Product Strategy → Technical Systems
 
 ## Current Projects
 
@@ -17,9 +15,7 @@ Detects extremely low-probability events that resolved true in prediction market
 Monitors political information streams and identifies potentially market-moving events from social media.
 
 **Geopolitical Signal Monitor**
-Aggregates open-source geopolitical signals to detect emerging strategic developments.
-
----
+Aggregates open-source geopolitical signals to detect emerging strategic developments
 
 ## Areas I’m Exploring
 
@@ -29,8 +25,6 @@ Aggregates open-source geopolitical signals to detect emerging strategic develop
 - Geopolitical intelligence systems  
 - Data infrastructure for complex information environments
 
----
-
-## Philosophy
-
+**## Philosophy
+**
 I’m interested in building systems that expand human knowledge.
